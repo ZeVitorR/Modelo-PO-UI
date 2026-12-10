@@ -1,0 +1,44 @@
+/* You can add global styles to this file, and also import other style files */
+po-menu {
+    --background-color: #192f45;
+    --border-color: #192f45;
+    --color: #ffffff;
+}
+po-menu-item {
+    display: block;
+    width: 100%;
+    cursor: pointer;
+
+    /* Estado padrão */
+    --color: #ffffff;
+    --background-color: transparent;
+
+    /* Mouse sobre o item */
+    --color-hover: #ffffff;
+    --background-color-hover: #23435f;
+
+    /* Item pressionado */
+    --background-color-pressed: #285b85;
+
+    /* Item selecionado */
+    --color-actived: #ffffff;
+    --background-color-actived: #285b85;
+
+    /* Contorno de foco */
+    --outline-color-focused: #4682b4;
+}
+po-menu-item .an,
+po-menu-item .po-icon,
+po-menu-item po-icon {
+    color: #ffffff !important;
+}
+.po-menu-mobile{
+    color: #192f45;
+}
+po-menu-item .po-menu-item-arrow {
+    color: #ffffff !important;
+}
+
+.po-menu-group-icon{
+    color: white;
+}
